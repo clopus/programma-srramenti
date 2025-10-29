@@ -1,0 +1,5 @@
+{
+  "name": "Calcolo Serramenti in Legno definitivo",
+  "description": "Un'applicazione per calcolare le misure di taglio per la costruzione di serramenti in legno. Permette di gestire le commesse, inserire le caratteristiche dettagliate di ogni serramento e generare una distinta dei pezzi e delle misure dei vetri.",
+  "requestFramePermissions": []
+}
